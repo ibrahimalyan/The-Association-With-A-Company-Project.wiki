@@ -1,0 +1,12 @@
+### Functional Requirements
+- **User Authentication**: Implement secure user login and registration processes, provide password recovery options, and establish role-based access control to differentiate between user roles like admin and worker.
+- **Add Projects**: Allow admin to create new projects by providing necessary details such as name, description, and deadlines, enable and giving access to workers for editing and updating of project information, also the ability to delete certain projects, and provide an overview page summarizing all ongoing projects.
+- **Add Participants**: Enable admins to invite participants to projects via email, manage participant lists by adding, removing.
+- **Make Projects Document**: admins and workers should be able to create documents related to projects. this can include how many participants are in that projects and their names , id , starting event date etc... , which is everything that can be related to that event to shown in one document.
+- **Search Bar and Filtering**: The system should provide a search bar and filtering options to allow users to easily find projects, participants. This enhances usability and efficiency by enabling quick access to relevant information.
+
+### Non-functional Requirements
+- **Change Language**: Support multiple languages for the user interface, allowing users to select their preferred language from a list, ensure that all text, labels, and messages are accurately translated, and maintain consistency across the entire application in the selected language.
+- **Reliability**: Ensure that the website performs consistently under various conditions, implement robust error handling to manage unexpected issues gracefully, regularly back up data to prevent loss, and incorporate failover mechanisms to maintain operation during system failures.
+- **Availability**: Aim for high website uptime, targeting all time availability, schedule maintenance activities during off-peak hours to minimize user disruption, and implement redundancy strategies to avoid single points of failure and ensure continuous availability.
+- **Scalability**: Design the website to efficiently handle increasing loads and user growth, and ensuring optimal performance.
