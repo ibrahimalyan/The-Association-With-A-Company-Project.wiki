@@ -1,5 +1,5 @@
 # The UML
-<img width="657" alt="UML" src="https://github.com/ibrahimalyan/The-Association-With-A-Company-Project/assets/76787009/45e97261-373f-41dc-b2ee-51fbb210a2c0">
+<img width="657" alt="UML" src="https://github.com/ibrahimalyan/The-Association-With-A-Company-Project/assets/76787009/9c1a1071-e954-4aaa-a5cd-e00f3bb32890">
 
 
 ## Critical_Path on our project Timelapse
