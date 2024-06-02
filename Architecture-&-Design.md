@@ -1,7 +1,7 @@
-Layers Diagram# 
+# Layers Diagram
 
 
-Class Diagram# 
+# Class Diagram
 
 
 Database Diagram# 
