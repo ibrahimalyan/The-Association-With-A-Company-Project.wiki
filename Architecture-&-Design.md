@@ -3,6 +3,7 @@
 ![Model databases](https://github.com/ibrahimalyan/The-Association-With-A-Company-Project/assets/92042693/99a95aab-becd-4849-91fe-bb2a1c609b5e)
 
 # Class Diagram
+![Class Diagram](https://github.com/ibrahimalyan/The-Association-With-A-Company-Project/assets/92042693/f7f3c2f0-a21d-4b1a-9127-55a9b66ac00e)
 
 
 # Database Diagram
