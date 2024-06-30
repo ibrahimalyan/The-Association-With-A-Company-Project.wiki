@@ -1,6 +1,4 @@
 
-### General Risk Assessment Table
-
 | Risk                          | Description                                                         | Severity | Likelihood | Mitigation Strategies                                                  | Plan to Reduce Impact                                           | Priority  |
 |-------------------------------|---------------------------------------------------------------------|----------|------------|-----------------------------------------------------------------------|-----------------------------------------------------------------|-----------|
 | **Unauthorized Access**       | Unauthorized users gaining access to the system                     | High     | Medium     | Implement strong authentication, use multi-factor authentication       | Regularly update authentication protocols, conduct security audits | 1         |
